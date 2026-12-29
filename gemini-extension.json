@@ -1,0 +1,6 @@
+{
+  "name": "nature-scientific-skills-gemini-plus",
+  "version": "1.0.0",
+  "description": "Gemini CLI extension combining Nature-style academic QA, scientific stats checks, and a zero-dependency manuscript integrity CLI.",
+  "contextFileName": "GEMINI.md"
+}
