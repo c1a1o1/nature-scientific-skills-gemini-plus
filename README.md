@@ -32,6 +32,8 @@ python3 scripts/validate.py
 python3 scripts/manuscript_integrity_check.py tests/sample_manuscript.md
 ```
 
+> **More in this category:** Browse **113+ free Research & Data Gemini skills** (860+ total in the directory) on [Free Gemini Skills](https://www.freegeminiskills.top/category/research-data).
+
 ## Included Files
 
 - `gemini-extension.json` — Official Gemini CLI extension manifest.
